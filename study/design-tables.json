@@ -1,0 +1,436 @@
+{
+ "tables used": 28,
+ "kinds": {
+  "extra separator": {
+   "rowmend": {
+    "right": 103,
+    "left alone": 5
+   },
+   "csv module": {
+    "wrong": 108
+   },
+   "pad and trim": {
+    "right": 107,
+    "wrong": 1
+   },
+   "first edit that fits": {
+    "right": 107,
+    "wrong": 1
+   }
+  },
+  "missing separator": {
+   "rowmend": {
+    "right": 82,
+    "left alone": 18
+   },
+   "csv module": {
+    "wrong": 100
+   },
+   "pad and trim": {
+    "wrong": 95,
+    "right": 5
+   },
+   "first edit that fits": {
+    "wrong": 93,
+    "right": 7
+   }
+  },
+  "stray quote": {
+   "rowmend": {
+    "right": 108
+   },
+   "csv module": {
+    "wrong": 108
+   },
+   "pad and trim": {
+    "wrong": 108
+   },
+   "first edit that fits": {
+    "right": 104,
+    "wrong": 4
+   }
+  },
+  "other separator": {
+   "rowmend": {
+    "right": 107,
+    "left alone": 1
+   },
+   "csv module": {
+    "wrong": 108
+   },
+   "pad and trim": {
+    "wrong": 108
+   },
+   "first edit that fits": {
+    "right": 96,
+    "wrong": 12
+   }
+  },
+  "line break inside a cell": {
+   "rowmend": {
+    "right": 49,
+    "left alone": 3,
+    "wrong": 1
+   },
+   "csv module": {
+    "wrong": 53
+   },
+   "pad and trim": {
+    "wrong": 53
+   },
+   "first edit that fits": {
+    "wrong": 53
+   }
+  },
+  "extra separator (line of names)": {
+   "rowmend": {
+    "left alone": 22,
+    "right": 5
+   },
+   "csv module": {
+    "wrong": 27
+   },
+   "pad and trim": {
+    "right": 26,
+    "wrong": 1
+   },
+   "first edit that fits": {
+    "right": 27
+   }
+  },
+  "missing separator (line of names)": {
+   "rowmend": {
+    "left alone": 25
+   },
+   "csv module": {
+    "wrong": 25
+   },
+   "pad and trim": {
+    "wrong": 25
+   },
+   "first edit that fits": {
+    "wrong": 23,
+    "right": 2
+   }
+  },
+  "stray quote (line of names)": {
+   "rowmend": {
+    "right": 26,
+    "left alone": 1
+   },
+   "csv module": {
+    "wrong": 27
+   },
+   "pad and trim": {
+    "wrong": 27
+   },
+   "first edit that fits": {
+    "right": 23,
+    "wrong": 4
+   }
+  },
+  "other separator (line of names)": {
+   "rowmend": {
+    "right": 25,
+    "left alone": 2
+   },
+   "csv module": {
+    "wrong": 27
+   },
+   "pad and trim": {
+    "wrong": 27
+   },
+   "first edit that fits": {
+    "right": 25,
+    "wrong": 2
+   }
+  },
+  "line break inside a cell (line of names)": {
+   "rowmend": {
+    "right": 3,
+    "left alone": 2
+   },
+   "csv module": {
+    "wrong": 5
+   },
+   "pad and trim": {
+    "wrong": 5
+   },
+   "first edit that fits": {
+    "wrong": 5
+   }
+  },
+  "separator inside a cell": {
+   "rowmend": {
+    "right": 25
+   },
+   "csv module": {
+    "wrong": 25
+   },
+   "pad and trim": {
+    "wrong": 25
+   },
+   "first edit that fits": {
+    "wrong": 22,
+    "right": 3
+   }
+  },
+  "separator inside a cell (line of names)": {
+   "rowmend": {
+    "left alone": 3
+   },
+   "csv module": {
+    "wrong": 3
+   },
+   "pad and trim": {
+    "wrong": 3
+   },
+   "first edit that fits": {
+    "right": 2,
+    "wrong": 1
+   }
+  }
+ },
+ "undamaged": [
+  {
+   "table": "tenth-circuit/tenth-circuit.csv",
+   "rows": 955,
+   "columns": 13,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "librarians/librarians-by-msa.csv",
+   "rows": 374,
+   "columns": 6,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "love-actually/love_actually_adjacencies.csv",
+   "rows": 15,
+   "columns": 15,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "comma-survey/comma-survey.csv",
+   "rows": 1130,
+   "columns": 13,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "most-common-name/adjusted-name-combinations-list.csv",
+   "rows": 401,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "fight-songs/fight-songs.csv",
+   "rows": 66,
+   "columns": 23,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "political-elasticity-scores/elasticity-by-district.csv",
+   "rows": 436,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "ahca-polls/ahca_polls.csv",
+   "rows": 16,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "quiet-caucus-2024/clustered_congress.csv",
+   "rows": 435,
+   "columns": 20,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "marriage/both_sexes.csv",
+   "rows": 18,
+   "columns": 75,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nfl-wide-receivers/advanced-historical.csv",
+   "rows": 6497,
+   "columns": 6,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "food-world-cup/food-world-cup-data.csv",
+   "rows": 1374,
+   "columns": 48,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "airline-safety/airline-safety.csv",
+   "rows": 57,
+   "columns": 8,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "voter-registration/new-voter-registrations.csv",
+   "rows": 107,
+   "columns": 4,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "forecast-methodology/historical-senate-predictions.csv",
+   "rows": 208,
+   "columns": 6,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "science-giving/science_federal_giving.csv",
+   "rows": 3,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": "The lines do not have a regular number of cells, so nothing was checked."
+  },
+  {
+   "table": "sandy-311-calls/sandy-311-calls-by-day.csv",
+   "rows": 1784,
+   "columns": 25,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "flying-etiquette-survey/flying-etiquette.csv",
+   "rows": 1041,
+   "columns": 27,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "congress-demographics/data_aging_congress.csv",
+   "rows": 29121,
+   "columns": 13,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nfl-ticket-prices/2014-average-ticket-price.csv",
+   "rows": 109,
+   "columns": 3,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "redistricting-2022-state-legislatures/fivethirtyeight_state_legislative_district_analysis.csv",
+   "rows": 56024,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "elo-blatter/elo_blatter.csv",
+   "rows": 210,
+   "columns": 8,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "hate-crimes/hate_crimes.csv",
+   "rows": 52,
+   "columns": 12,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "cousin-marriage/cousin-marriage-data.csv",
+   "rows": 71,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "police-deaths/all_data.csv",
+   "rows": 22801,
+   "columns": 4,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nba-raptor/historical_RAPTOR_by_player.csv",
+   "rows": 19160,
+   "columns": 15,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "polls/2024-averages/presidential_general_averages_2024-09-12_uncorrected.csv",
+   "rows": 27102,
+   "columns": 9,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "unisex-names/aging_curve.csv",
+   "rows": 13,
+   "columns": 6,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "fandango/fandango_score_comparison.csv",
+   "rows": 147,
+   "columns": 22,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "births/US_births_1994-2003_CDC_NCHS.csv",
+   "rows": 3653,
+   "columns": 5,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  }
+ ]
+}

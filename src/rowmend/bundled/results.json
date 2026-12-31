@@ -1,0 +1,275 @@
+{
+ "measured": "2026-12-31",
+ "pollock": [
+  {
+   "kind": "Another separator in one row",
+   "files": 84,
+   "rowmend": [
+    35,
+    49,
+    0
+   ],
+   "first": [
+    35,
+    0,
+    49
+   ],
+   "pad": [
+    0,
+    0,
+    84
+   ],
+   "csv": [
+    0,
+    0,
+    84
+   ]
+  },
+  {
+   "kind": "A separator is missing",
+   "files": 672,
+   "rowmend": [
+    650,
+    22,
+    0
+   ],
+   "first": [
+    1,
+    0,
+    671
+   ],
+   "pad": [
+    83,
+    0,
+    589
+   ],
+   "csv": [
+    0,
+    0,
+    672
+   ]
+  },
+  {
+   "kind": "A stray quote",
+   "files": 504,
+   "rowmend": [
+    503,
+    1,
+    0
+   ],
+   "first": [
+    380,
+    0,
+    124
+   ],
+   "pad": [
+    0,
+    0,
+    504
+   ],
+   "csv": [
+    0,
+    0,
+    504
+   ]
+  },
+  {
+   "kind": "An extra separator",
+   "files": 504,
+   "rowmend": [
+    495,
+    9,
+    0
+   ],
+   "first": [
+    504,
+    0,
+    0
+   ],
+   "pad": [
+    504,
+    0,
+    0
+   ],
+   "csv": [
+    0,
+    0,
+    504
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "kind": "An extra separator",
+   "files": 112,
+   "rowmend": [
+    111,
+    1,
+    0
+   ],
+   "first": [
+    100,
+    0,
+    12
+   ],
+   "pad": [
+    100,
+    0,
+    12
+   ],
+   "csv": [
+    0,
+    0,
+    112
+   ]
+  },
+  {
+   "kind": "A separator is missing",
+   "files": 100,
+   "rowmend": [
+    89,
+    10,
+    1
+   ],
+   "first": [
+    5,
+    0,
+    95
+   ],
+   "pad": [
+    0,
+    0,
+    100
+   ],
+   "csv": [
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "kind": "A stray quote",
+   "files": 112,
+   "rowmend": [
+    111,
+    1,
+    0
+   ],
+   "first": [
+    108,
+    0,
+    4
+   ],
+   "pad": [
+    0,
+    0,
+    112
+   ],
+   "csv": [
+    0,
+    0,
+    112
+   ]
+  },
+  {
+   "kind": "Another separator in one row",
+   "files": 107,
+   "rowmend": [
+    106,
+    0,
+    1
+   ],
+   "first": [
+    97,
+    0,
+    10
+   ],
+   "pad": [
+    0,
+    0,
+    107
+   ],
+   "csv": [
+    0,
+    0,
+    107
+   ]
+  },
+  {
+   "kind": "A line break splits the row",
+   "files": 68,
+   "rowmend": [
+    54,
+    5,
+    9
+   ],
+   "first": [
+    0,
+    0,
+    68
+   ],
+   "pad": [
+    0,
+    0,
+    68
+   ],
+   "csv": [
+    0,
+    0,
+    68
+   ]
+  },
+  {
+   "kind": "A text with commas has no quotes",
+   "files": 35,
+   "rowmend": [
+    35,
+    0,
+    0
+   ],
+   "first": [
+    7,
+    0,
+    28
+   ],
+   "pad": [
+    0,
+    0,
+    35
+   ],
+   "csv": [
+    0,
+    0,
+    35
+   ]
+  },
+  {
+   "kind": "Any of these, in the line of names",
+   "files": 119,
+   "rowmend": [
+    61,
+    58,
+    0
+   ],
+   "first": [
+    81,
+    0,
+    38
+   ],
+   "pad": [
+    27,
+    0,
+    92
+   ],
+   "csv": [
+    0,
+    0,
+    119
+   ]
+  }
+ ],
+ "used": 29,
+ "rows": 303762,
+ "changed": 0,
+ "undamaged": 30
+}

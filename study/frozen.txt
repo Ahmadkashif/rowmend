@@ -1,0 +1,5 @@
+Rules after the fix for texts over several lines, 2026-12-31 05:12
+2189e5367ad7c030c037f35293ba2869db200a53883294b6929371a5a45d43a3  src/rowmend/table.py
+91d4d89d15039fa312ea541b80c357331a3f4c3088ddf15d82745fd58b64b40d  src/rowmend/columns.py
+76b827a4755dd9125a58f00939901787f09fd78978766e19fb9bba56e2afc1b7  src/rowmend/mend.py
+328d32899b1e043852bbfd0451f71ed1f4d5786db6d1230b3140b7d073c6dcb4  scripts/study.py

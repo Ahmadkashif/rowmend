@@ -1,0 +1,434 @@
+{
+ "tables used": 29,
+ "kinds": {
+  "extra separator": {
+   "rowmend": {
+    "right": 111,
+    "left alone": 1
+   },
+   "csv module": {
+    "wrong": 112
+   },
+   "pad and trim": {
+    "right": 100,
+    "wrong": 12
+   },
+   "first edit that fits": {
+    "right": 100,
+    "wrong": 12
+   }
+  },
+  "missing separator": {
+   "rowmend": {
+    "right": 89,
+    "left alone": 10,
+    "wrong": 1
+   },
+   "csv module": {
+    "wrong": 100
+   },
+   "pad and trim": {
+    "wrong": 100
+   },
+   "first edit that fits": {
+    "wrong": 95,
+    "right": 5
+   }
+  },
+  "stray quote": {
+   "rowmend": {
+    "right": 111,
+    "left alone": 1
+   },
+   "csv module": {
+    "wrong": 112
+   },
+   "pad and trim": {
+    "wrong": 112
+   },
+   "first edit that fits": {
+    "right": 108,
+    "wrong": 4
+   }
+  },
+  "other separator": {
+   "rowmend": {
+    "right": 106,
+    "wrong": 1
+   },
+   "csv module": {
+    "wrong": 107
+   },
+   "pad and trim": {
+    "wrong": 107
+   },
+   "first edit that fits": {
+    "right": 97,
+    "wrong": 10
+   }
+  },
+  "line break inside a cell": {
+   "rowmend": {
+    "right": 54,
+    "left alone": 5,
+    "wrong": 9
+   },
+   "csv module": {
+    "wrong": 68
+   },
+   "pad and trim": {
+    "wrong": 68
+   },
+   "first edit that fits": {
+    "wrong": 68
+   }
+  },
+  "extra separator (line of names)": {
+   "rowmend": {
+    "left alone": 26,
+    "right": 2
+   },
+   "csv module": {
+    "wrong": 28
+   },
+   "pad and trim": {
+    "right": 27,
+    "wrong": 1
+   },
+   "first edit that fits": {
+    "right": 27,
+    "wrong": 1
+   }
+  },
+  "missing separator (line of names)": {
+   "rowmend": {
+    "left alone": 25
+   },
+   "csv module": {
+    "wrong": 25
+   },
+   "pad and trim": {
+    "wrong": 25
+   },
+   "first edit that fits": {
+    "wrong": 25
+   }
+  },
+  "stray quote (line of names)": {
+   "rowmend": {
+    "right": 28
+   },
+   "csv module": {
+    "wrong": 28
+   },
+   "pad and trim": {
+    "wrong": 28
+   },
+   "first edit that fits": {
+    "right": 28
+   }
+  },
+  "other separator (line of names)": {
+   "rowmend": {
+    "right": 25,
+    "left alone": 3
+   },
+   "csv module": {
+    "wrong": 28
+   },
+   "pad and trim": {
+    "wrong": 28
+   },
+   "first edit that fits": {
+    "right": 25,
+    "wrong": 3
+   }
+  },
+  "line break inside a cell (line of names)": {
+   "rowmend": {
+    "right": 6,
+    "left alone": 3
+   },
+   "csv module": {
+    "wrong": 9
+   },
+   "pad and trim": {
+    "wrong": 9
+   },
+   "first edit that fits": {
+    "wrong": 9
+   }
+  },
+  "separator inside a cell": {
+   "rowmend": {
+    "right": 35
+   },
+   "csv module": {
+    "wrong": 35
+   },
+   "pad and trim": {
+    "wrong": 35
+   },
+   "first edit that fits": {
+    "wrong": 28,
+    "right": 7
+   }
+  },
+  "separator inside a cell (line of names)": {
+   "rowmend": {
+    "left alone": 1
+   },
+   "csv module": {
+    "wrong": 1
+   },
+   "pad and trim": {
+    "wrong": 1
+   },
+   "first edit that fits": {
+    "right": 1
+   }
+  }
+ },
+ "undamaged": [
+  {
+   "table": "classic-rock/classic-rock-raw-data.csv",
+   "rows": 37674,
+   "columns": 9,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "congress-generic-ballot/generic_topline_historical.csv",
+   "rows": 7670,
+   "columns": 9,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "mayweather-mcgregor/tweets.csv",
+   "rows": 13891,
+   "columns": 7,
+   "changed": 1042,
+   "reported": 2800,
+   "note": ""
+  },
+  {
+   "table": "partisan-lean/2018/fivethirtyeight_partisan_lean_DISTRICTS.csv",
+   "rows": 436,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "special-elections/special-elections.csv",
+   "rows": 201,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "primary-project-2022/dem_candidates.csv",
+   "rows": 1078,
+   "columns": 26,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "mueller-polls/mueller-approval-polls.csv",
+   "rows": 66,
+   "columns": 12,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "obama-commutations/obama_commutations.csv",
+   "rows": 7078,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "sports-political-donations/sports-political-donations.csv",
+   "rows": 2799,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "fifa/fifa_countries_audience.csv",
+   "rows": 192,
+   "columns": 5,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "covid-geography/mmsa-icu-beds.csv",
+   "rows": 137,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "impeachment-polls/impeachment_polls.csv",
+   "rows": 551,
+   "columns": 24,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nfl-favorite-team/team-picking-categories.csv",
+   "rows": 33,
+   "columns": 17,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "murder_2016/murder_2015_final.csv",
+   "rows": 84,
+   "columns": 5,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "gop-candidate-visits-2024/candidate_visits.csv",
+   "rows": 1742,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nfl-suspensions/nfl-suspensions-data.csv",
+   "rows": 270,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "nba-elo/nbaallelo.csv",
+   "rows": 126315,
+   "columns": 23,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "trump-lawsuits/trump-lawsuits.csv",
+   "rows": 58,
+   "columns": 16,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "terrorism/country_stats_1993_appendix2.csv",
+   "rows": 130,
+   "columns": 7,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "religion-survey/religion-survey-results.csv",
+   "rows": 1041,
+   "columns": 48,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "bechdel/movies.csv",
+   "rows": 1795,
+   "columns": 15,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "tarantino/tarantino.csv",
+   "rows": 1895,
+   "columns": 4,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "alcohol-consumption/drinks.csv",
+   "rows": 194,
+   "columns": 5,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "redistricting-alternate-maps/redistricting-alternate-maps.csv",
+   "rows": 51,
+   "columns": 23,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "russia-investigation/russia-investigation.csv",
+   "rows": 195,
+   "columns": 13,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "infrastructure-jobs/payroll-states.csv",
+   "rows": 54,
+   "columns": 2,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "district-urbanization-index-2022/urbanization-index-2022.csv",
+   "rows": 436,
+   "columns": 10,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "mlb-quasi-win-shares/quasi_winshares.csv",
+   "rows": 98797,
+   "columns": 16,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "august-senate-polls/august_senate_polls.csv",
+   "rows": 595,
+   "columns": 11,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  },
+  {
+   "table": "police-locals/police-locals.csv",
+   "rows": 76,
+   "columns": 8,
+   "changed": 0,
+   "reported": 0,
+   "note": ""
+  }
+ ]
+}

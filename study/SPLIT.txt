@@ -1,0 +1,5 @@
+Set before looking inside any file (2026-12-31).
+Design: row_more_sep and row_extra_quote on rows 1 to 28.
+Test, by place: row_more_sep and row_extra_quote on rows 29 to 84.
+Test, by kind: every row_less_sep and row_field_delimiter file.
+file_* files: whole-file changes (other separator, preamble, no header). Used to check that nothing is "repaired" that is not broken.

@@ -1,0 +1,37 @@
+{
+ "design: row_extra_quote": {
+  "files": 252,
+  "rowmend": {
+   "right": 251,
+   "row": 1,
+   "left alone": 1
+  },
+  "csv module": {
+   "wrong": 252
+  },
+  "pad and trim": {
+   "wrong": 252
+  },
+  "first edit that fits": {
+   "right": 190,
+   "wrong": 62
+  }
+ },
+ "design: row_more_sep": {
+  "files": 252,
+  "rowmend": {
+   "right": 251,
+   "row": 1,
+   "left alone": 1
+  },
+  "csv module": {
+   "wrong": 252
+  },
+  "pad and trim": {
+   "right": 252
+  },
+  "first edit that fits": {
+   "right": 252
+  }
+ }
+}

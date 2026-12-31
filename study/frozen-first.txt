@@ -1,0 +1,5 @@
+Rules frozen before the test part was scored, 2026-12-31 05:09
+2189e5367ad7c030c037f35293ba2869db200a53883294b6929371a5a45d43a3  src/rowmend/table.py
+91d4d89d15039fa312ea541b80c357331a3f4c3088ddf15d82745fd58b64b40d  src/rowmend/columns.py
+7d1ab2b461df8eac40e0ac76cbedb7fde8cfb557abe25cf14ca27f64bafc2d71  src/rowmend/mend.py
+328d32899b1e043852bbfd0451f71ed1f4d5786db6d1230b3140b7d073c6dcb4  scripts/study.py

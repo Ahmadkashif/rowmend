@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>rowmend</title>
+<style>
+:root{--ink:#12352b;--soft:#4d6b61;--cell:#c9dfd6;--ground:#fff;--sheet:#eef7f3;--thread:#c8102e;--off:#fde3e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 "Gill Sans","Gill Sans MT",Cabin,Carlito,Calibri,sans-serif}
+main,header{max-width:1000px;margin:0 auto;padding:0 24px}
+header{padding-top:44px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:0 0 14px;font-weight:600;max-width:17ch}
+h2{font-size:26px;font-weight:600;margin:52px 0 10px}
+p{max-width:66ch;margin:0 0 12px}
+.small{font-size:15px;color:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 20px}
+.tabs button{font:inherit;font-size:16px;color:var(--ink);background:var(--ground);border:1px solid var(--ink);border-radius:3px;padding:8px 13px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--thread);outline-offset:2px}
+.raw{background:var(--sheet);border:1px solid var(--cell);padding:16px 18px;font:15px/1.9 ui-monospace,"DejaVu Sans Mono",Menlo,monospace;overflow-wrap:anywhere}
+.raw b{font-weight:400;color:var(--soft);user-select:none}
+.stitch{display:inline-block;color:var(--thread);font-weight:700;border-top:3px dashed var(--thread);border-bottom:3px dashed var(--thread);line-height:1.15;padding:0 5px;margin:0 3px;white-space:pre}
+.bad{background:var(--off);outline:2px solid var(--thread);font-weight:700;padding:0 3px}
+.say{margin:14px 0 18px;font-size:19px}
+table{border-collapse:collapse;width:100%}
+.sheet{table-layout:fixed}
+.sheet th,.sheet td{border:1px solid var(--cell);text-align:left;padding:8px 11px;vertical-align:top;overflow-wrap:anywhere}
+.sheet thead th{background:var(--sheet);font-weight:600}
+.sheet tbody th{font-weight:600;width:20%}
+.sheet col.n{width:23%}
+.sheet td.off{background:var(--off)}
+.sheet td.none{color:var(--soft)}
+.res{margin:14px 0 26px}
+.res caption{text-align:left;font-weight:600;font-size:19px;padding:0 0 8px}
+.res th,.res td{padding:8px 10px;border-bottom:1px solid var(--cell);text-align:right;font-variant-numeric:tabular-nums;font-weight:400}
+.res th:first-child{text-align:left;width:38%}
+.res thead th{color:var(--soft);vertical-align:bottom;font-size:15px}
+.res td.us{font-weight:700}
+.res tr.sum>*{border-bottom:0;border-top:2px solid var(--ink);font-weight:700}
+a{color:inherit}
+footer{max-width:1000px;margin:40px auto 60px;padding:0 24px}
+@media(max-width:640px){.sheet,.sheet tbody,.sheet tr,.sheet td,.sheet tbody th{display:block;width:auto}.sheet thead{display:none}.sheet tr{border:1px solid var(--cell);margin:0 0 10px}.sheet th,.sheet td{border:0;border-bottom:1px solid var(--cell)}.sheet tbody th{background:var(--sheet);width:auto}.sheet td::before{content:attr(data-l);display:block;font-size:14px;color:var(--soft)}
+.res thead{display:none}.res,.res tbody,.res tr,.res caption{display:block}.res tr{padding:10px 0;border-bottom:1px solid var(--cell)}.res th:first-child{display:block;width:auto;border:0;padding:0 0 4px;font-weight:600}.res td{display:flex;justify-content:space-between;border:0;padding:2px 0}.res td::before{content:attr(data-l);color:var(--soft);font-weight:400}.res tr.sum>*{border:0}.res tr.sum{border-top:2px solid var(--ink)}}
+</style></head><body>
+<header><h1>One wrong comma, and the whole row slips.</h1>
+<p>rowmend finds the row in a CSV file that does not fit, tries every single small repair, and keeps one only when it is clearly the best. Every other line stays exactly as it was.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Broken files"></div></header>
+<main>
+<div class="raw" id="raw" aria-live="polite"></div>
+<p class="say" id="say"></p>
+<table class="sheet"><colgroup><col class="n"><col><col></colgroup><thead><tr><th>Column</th><th>Read as it is</th><th>After mending</th></tr></thead><tbody id="sheet"></tbody></table>
+<p class="small" style="margin-top:12px">These are files from the Pollock benchmark. The tool ran on them when this page was made, and the result was compared with the benchmark's clean copy.</p>
+<h2>How does it know?</h2>
+<p>It learns from the good rows what each column looks like: dates here, a price there, a product code with two letters and four digits. A missing comma can go in many places, but only one of them gives a code and a price that both look right. If two repairs look about equally good, it changes nothing and says so. It uses fixed rules and counts, and no language model.</p>
+<h2>How often is it right?</h2>
+<p>"Right" means that the whole table equals the clean copy. "Left alone" means that it reported the row and changed nothing. Simple methods never say that they are unsure.</p>
+<div id="res"></div>
+<p>It also read {{UNDAMAGED}} real tables that nobody damaged, {{ROWS}} rows in all, and changed none of them. The first version did wrongly change 1,042 rows of one table there, where long texts run over several lines. That was fixed, and all figures here are from the second scoring. The figures for damaged files were the same both times.</p>
+<h2>What to keep in mind</h2>
+<p>Pollock is one small table, damaged in thousands of ways. The second set has {{USED}} other real tables, but we damaged them with our own script. A split row is the riskiest case: in 9 of 68 such files the repair was wrong. It mends one damage per row. A stray quote is kept as part of the text, so nothing you had is lost. Check the list of repairs before you use the new file.</p>
+</main><footer class="small">Pollock benchmark, Hasso Plattner Institute, MIT License. Other tables: FiveThirtyEight, CC BY 4.0. Recorded on {{DATE}}.</footer>
+<script>
+const D={{DATA}};const $=i=>document.getElementById(i);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const vis=s=>s.replace(/\n/g,'\u23ce');
+function show(f){[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',D.files[i]===f));
+ const raw=$('raw');raw.replaceChildren(el('b','','line '+f.line+'  '));
+ const a=f.before,b=f.after;
+ if(b===null)raw.append(vis(a));else{
+  let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;
+  let j=0;while(j<a.length-i&&j<b.length-i&&a[a.length-1-j]===b[b.length-1-j])j++;
+  const cut=a.slice(i,a.length-j),put=b.slice(i,b.length-j),clip=(s,end)=>s.length<=150?s:end?'... '+s.slice(-140):s.slice(0,140)+' ...';
+  if(cut.length>12)raw.append(clip(b,false));else{raw.append(vis(clip(a.slice(0,i),true)));if(cut)raw.append(el('span','bad',vis(cut)));if(put)raw.append(el('span','stitch',put));raw.append(vis(clip(a.slice(a.length-j),false)))}}
+ const names={'missing separator':'The missing comma is put back.','extra separator':'The extra comma is taken out.','stray quote':'The stray quote is treated as text, so it no longer swallows what follows.','other separator':'This row used spaces. It is written with commas, like the rest.'};
+ $('say').textContent=b===null?'Left alone. '+f.why[0].toUpperCase()+f.why.slice(1)+': the names have no pattern to compare with.':names[f.kind]+(f.right?' The table now equals the clean copy.':'')+(f.read!==f.rows?` Without the repair, ${f.rows-f.read} more row${f.rows-f.read>1?'s':''} would vanish.`:'');
+ const n=Math.max(f.names.length,f.asis.length);$('sheet').replaceChildren();
+ const clip=s=>s.length>120?s.slice(0,116)+' ...':s;
+ for(let k=0;k<n;k++){const tr=el('tr');tr.append(el('th','',b===null?'Column '+(k+1):f.names[k]??'(no such column)'));
+  const x=f.asis[k],y=f.mended?f.mended[k]:null;
+  const c=el('td',x===undefined?(k<f.names.length?'none off':'none'):(f.mended&&x!==y?'off':''),x===undefined?'nothing':x===''?'(empty)':vis(clip(x)));c.dataset.l='Read as it is';
+  const d=el('td',y==null||y===''?'none':'',f.mended?(y===undefined?'':y===''?'(empty)':clip(y)):'not changed');d.dataset.l='After mending';tr.append(c,d);$('sheet').append(tr)}}
+D.files.forEach(f=>{const b=el('button','',f.title);b.onclick=()=>show(f);$('tabs').append(b)});show(D.files[0]);
+const H=['Files','Right','Left alone','Wrong','First edit that fits, right','Pad and trim, right'];
+for(const [k,t] of [['pollock','Pollock files kept aside while the rules were made'],['tables','Other real tables, damaged by our script']]){const r=D.results[k],T=el('table','res');T.append(el('caption','',t));const h=el('thead'),hr=el('tr');['Damage',...H].forEach(x=>hr.append(el('th','',x)));h.append(hr);const B=el('tbody');
+ const row=(name,n,o,c)=>{const tr=el('tr',c);tr.append(el('th','',name));[n,...o.rowmend,o.first[0],o.pad[0]].forEach((v,i)=>{const d=el('td',i==1?'us':'',v.toLocaleString('en'));d.dataset.l=H[i];tr.append(d)});B.append(tr)};
+ r.rows.forEach(x=>row(x.kind,x.files,x));row('All',r.n,r.sum,'sum');T.append(h,B);$('res').append(T)}
+</script></body></html>

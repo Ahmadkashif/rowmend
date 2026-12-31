@@ -1,0 +1,70 @@
+{
+ "test, other kinds: row_field_delimiter": {
+  "files": 84,
+  "rowmend": {
+   "right": 35,
+   "left alone": 49
+  },
+  "csv module": {
+   "wrong": 84
+  },
+  "pad and trim": {
+   "wrong": 84
+  },
+  "first edit that fits": {
+   "right": 35,
+   "wrong": 49
+  }
+ },
+ "test, other kinds: row_less_sep": {
+  "files": 672,
+  "rowmend": {
+   "left alone": 22,
+   "right": 650
+  },
+  "csv module": {
+   "wrong": 672
+  },
+  "pad and trim": {
+   "wrong": 589,
+   "right": 83
+  },
+  "first edit that fits": {
+   "wrong": 671,
+   "right": 1
+  }
+ },
+ "test, other rows: row_extra_quote": {
+  "files": 504,
+  "rowmend": {
+   "right": 503,
+   "left alone": 1
+  },
+  "csv module": {
+   "wrong": 504
+  },
+  "pad and trim": {
+   "wrong": 504
+  },
+  "first edit that fits": {
+   "right": 380,
+   "wrong": 124
+  }
+ },
+ "test, other rows: row_more_sep": {
+  "files": 504,
+  "rowmend": {
+   "left alone": 9,
+   "right": 495
+  },
+  "csv module": {
+   "wrong": 504
+  },
+  "pad and trim": {
+   "right": 504
+  },
+  "first edit that fits": {
+   "right": 504
+  }
+ }
+}
